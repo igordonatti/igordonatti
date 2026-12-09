@@ -6,7 +6,7 @@ Campo Grande, Brazil
 I build full-stack products, resilient enterprise integrations, and practical AI automations — from API design and data modeling to cloud deployments and native apps. Today I'm an Integrations & Automation Engineer at [Mindcloud](https://mindcloud.co), connecting ERPs, CRMs, and financial systems in production. Computer Engineering graduate (UFGD).
 
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/igor-donatti-6655111ab/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111214?style=flat&logo=vercel&logoColor=white)](https://portfolio-rho-eight-0zdf0n5lwr.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111214?style=flat&logo=vercel&logoColor=white)](https://igordonatti.com.br)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:igordonatti.id@gmail.com)
 
 ---
