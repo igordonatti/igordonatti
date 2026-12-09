@@ -28,10 +28,9 @@ I build full-stack products, resilient enterprise integrations, and practical AI
 | [**codecrafters-claude-code-typescript**](https://github.com/igordonatti/codecrafters-claude-code-typescript) | Building an AI coding assistant from scratch following the CodeCrafters Claude Code challenge. | TypeScript, OpenAI-compatible tool calling, agent loop, multi-tool orchestration |
 | [**agents-app-backend**](https://github.com/igordonatti/agents-app-backend) | Multitenant backend for configuring and managing AI chatbots and agent workflows. | NestJS, TypeScript, PostgreSQL, multitenant architecture |
 
-### Products & work in production
+### Products in production
 
 - [**Relator Digital**](https://relator.digital): marketing and paid-media analytics platform integrating Meta, Google Ads, GA4, HubSpot, GSC, and RD Station. Full-stack engineering, multitenant PostgreSQL, Docker/AWS, CI/CD, and autonomous n8n agents.
-- [**Strike Brasil**](https://strikebrasil.com): high-traffic B2C platform for automotive performance. Node.js/React evolution, MySQL query tuning, and n8n operational automations.
 - [**IDG Consultoria**](https://idg-consultoria.vercel.app): consulting landing page for software engineering, systems integration, and process automation. Next.js, TypeScript.
 
 ### Tech stack
